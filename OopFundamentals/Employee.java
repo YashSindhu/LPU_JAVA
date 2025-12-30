@@ -1,6 +1,13 @@
 package OopFundamentals;
 
 public class Employee {
-	int eid;
-	String ename;
+    private final int employeeId;
+    
+    public Employee(int employeeId) {
+        this.employeeId = employeeId;
+    }
+    
+    public int getEmployeeId() {
+        return employeeId;
+    }
 }
